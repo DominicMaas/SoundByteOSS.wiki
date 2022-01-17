@@ -1,6 +1,6 @@
 # UWP Changelog
 
-## Development
+## 22.0.4
 
 - Point app changelog to this page
 - Fix issue when launching app in release mode
@@ -24,3 +24,11 @@
 - Fixed YouTube playback issues
 - Updated packages
 - Changed minimum supported and target supported windows versions
+
+## 19.7.1
+
+- Fixed YouTube playback issues.
+- Updated libraries. 
+
+### Developers
+- Music providers now make use of JS Pools. This should improve content loading performance at a small memory expense. A future update will limit the size of the JS pool on Xbox. See "New & Hot SoundCloud Tracks" and "Top 50 SoundCloud Tracks" as an example of a Music Provider making use of JS Pools.
