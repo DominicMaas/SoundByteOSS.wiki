@@ -1,5 +1,16 @@
 # UWP Changelog
 
+## Development
+
+- Point app changelog to this page
+- Fix issue when launching app in release mode
+
+## 22.0.3
+
+- Remove SoundByte Account functionality
+- Bump packages
+- Move authentication code from SoundByte servers to dominicmaas.co.nz website
+
 ## 19.13.15
 - Reverted change to minimum and target supported windows versions
 - Added support for ARM64
