@@ -9,9 +9,13 @@
 
 ## 22.0.3
 
-- Remove SoundByte Account functionality
+- Remove SoundByte account functionality from the app
+- Remove SoundCloud Stream source (no longer supported)
+- You must now be logged in to access the SoundCloud API. All SoundCloud functions of the app will not work without being logged in (including listening to music).
 - Bump packages
 - Move authentication code from SoundByte servers to dominicmaas.co.nz website
+- YouTube login is still broken. API access may work, playback may work.
+- Main page now contains a webview pointing towards "https://dominicmaas.co.nz/soundbyte-postmortem?isSoundByteContext=true"
 
 ## 19.13.15
 - Reverted change to minimum and target supported windows versions
