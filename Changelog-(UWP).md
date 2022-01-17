@@ -4,6 +4,8 @@
 
 - Point app changelog to this page
 - Fix issue when launching app in release mode
+- Target Windows 11 SDK, set minimum SDK to Windows 10 (1809)
+- Bump AppCenter version
 
 ## 22.0.3
 
